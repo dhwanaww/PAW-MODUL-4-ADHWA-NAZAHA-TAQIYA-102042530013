@@ -70,7 +70,7 @@
             </div>
         </div>
 
-        <!-- Riwayat Peminjaman Buku Ini -->
+        {{-- Riwayat Peminjaman Buku Ini --}}
         <div class="card shadow-sm border-0">
             <div class="card-header bg-white py-3">
                 <h5 class="fw-bold mb-0">Riwayat Peminjaman Buku Ini</h5>
